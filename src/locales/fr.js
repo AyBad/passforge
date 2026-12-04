@@ -60,7 +60,7 @@ export default {
 
   version: 'Version', aboutText: 'PassForge génère des mots de passe solides et les conserve en sécurité, uniquement sur votre téléphone.',
   about1: 'Fonctionne sans Internet, sans compte', about2: 'Chiffrement AES-256 et RSA-2048', about3: 'Génération aléatoire cryptographique', about4: 'Liste protégée par code PIN, captures d’écran bloquées',
-  privacy: 'Confidentialité', privacyText: 'PassForge ne collecte, n’envoie et ne partage aucun mot de passe ni aucune donnée personnelle. Tout reste chiffré sur l’appareil. La connexion Internet sert à afficher les publicités de la version gratuite (fournies par Google AdMob, qui n’a jamais accès à vos mots de passe) et à compter de façon totalement anonyme les ouvertures et utilisations de l’application (uniquement des nombres, sans identifiant ni donnée personnelle).',
+  privacy: 'Confidentialité', privacyText: 'PassForge ne collecte, n’envoie et ne partage aucun mot de passe ni aucune donnée personnelle. Tout reste chiffré sur l’appareil. La connexion Internet sert à afficher les publicités de la version gratuite (fournies par Google AdMob, qui n’a jamais accès à vos mots de passe) et à compter de façon totalement anonyme les ouvertures, les utilisations et les erreurs techniques de l’application (uniquement des nombres, sans identifiant ni donnée personnelle).',
   ad: 'Pub', testBanner: 'Bannière publicitaire de test', testInter: 'Publicité plein écran de test',
   mode_password: "Mot de passe",
   mode_passphrase: "Phrase de passe",
