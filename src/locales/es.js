@@ -60,7 +60,7 @@ export default {
 
   version: 'Versión', aboutText: 'PassForge genera contraseñas seguras y las guarda a salvo, solo en tu teléfono.',
   about1: 'Funciona sin Internet y sin cuenta', about2: 'Cifrado AES-256 y RSA-2048', about3: 'Generación aleatoria criptográfica', about4: 'Lista protegida con PIN, capturas bloqueadas',
-  privacy: 'Privacidad', privacyText: 'PassForge no recopila, envía ni comparte ninguna contraseña ni dato personal. Todo queda cifrado en el dispositivo. La conexión a Internet solo sirve para mostrar los anuncios de la versión gratuita (de Google AdMob, que nunca tiene acceso a tus contraseñas).',
+  privacy: 'Privacidad', privacyText: 'PassForge no recopila, envía ni comparte ninguna contraseña ni dato personal. Todo queda cifrado en el dispositivo. La conexión a Internet sirve para mostrar los anuncios de la versión gratuita (de Google AdMob, que nunca tiene acceso a tus contraseñas) y para contar de forma totalmente anónima las aperturas y usos de la app (solo números, sin identificador ni datos personales).',
   ad: 'Anuncio', testBanner: 'Banner publicitario de prueba', testInter: 'Anuncio de prueba a pantalla completa',
   mode_password: "Contraseña",
   mode_passphrase: "Frase de contraseña",

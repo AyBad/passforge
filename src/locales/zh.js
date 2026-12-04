@@ -60,7 +60,7 @@ export default {
 
   version: '版本', aboutText: 'PassForge 生成高强度密码，并安全地只保存在您的手机上。',
   about1: '无需联网，无需账号', about2: 'AES-256 和 RSA-2048 加密', about3: '密码学安全的随机生成', about4: 'PIN 码保护列表，禁止截屏',
-  privacy: '隐私', privacyText: 'PassForge 不收集、不发送、不分享任何密码或个人数据。所有内容都加密保存在设备上。联网仅用于显示免费版的广告（由 Google AdMob 提供，它永远无法访问您的密码）。',
+  privacy: '隐私', privacyText: 'PassForge 不收集、不发送、不分享任何密码或个人数据。所有内容都加密保存在设备上。联网用于显示免费版的广告（由 Google AdMob 提供，它永远无法访问您的密码），以及完全匿名地统计应用的打开和使用次数（仅为数字，不含任何标识符或个人数据）。',
   ad: '广告', testBanner: '测试横幅广告', testInter: '测试全屏广告',
   mode_password: "密码",
   mode_passphrase: "密码短语",
