@@ -10,6 +10,8 @@ import * as billing from './billing.js';
 import { endSplash } from './splash.js';
 import { noteFirstUse, maybeAskReview, openStorePage } from './review.js';
 import { native, copy, saveFile, shareFile, pickFile, inExternal, bio } from './device.js';
+import { syphaxStart, syphaxCount } from './syphax-stats.js';   // compteurs anonymes + réglages à distance (console Thynext Apps)
+import { version } from '../package.json';
 
 const VERSION = __APP_VERSION__;
 let S;                 // settings
@@ -35,6 +37,7 @@ async function start() {
   if (!S.onboarded) { let first; await endSplash(() => { first = onboarding(); }); await first; home(); }
   else await endSplash(home);
   prepareInterstitial();
+  syphaxStart('passforge', version);
   // Google Play says whether this account owns Pro (reinstall, new phone, refund)
   billing.owned().then(async (o) => {
     if (o === null || o === S.pro) return;
@@ -388,6 +391,7 @@ async function run() {
   for (let i = 0; i < n; i++) out.push(await makeOne());
   if (id !== runId) return; // a newer generation started meanwhile
   results = out;
+  syphaxCount('uses');
   drawResults();
 }
 
@@ -819,7 +823,7 @@ async function proScreen() {
       if (await confirmBox(t('proBuyTitle'), t('proBuyText'), { ok: t('proConfirm') })) activate();
       return;
     }
-    try { if (await billing.buy()) activate(); }
+    try { if (await billing.buy()) { syphaxCount('buys'); const c = Math.round(parseFloat(String(prod.price || '').replace(/[^0-9,.]/g, '').replace(',', '.')) * 100); if (c > 0) syphaxCount('buy_cents', c); activate(); } }
     catch (e) { alertBox(t('proMode'), t('proError') + (e.message ? `<br><small>${esc(e.message)}</small>` : '')); }
   };
   if ($('.p-restore')) $('.p-restore').onclick = async () => {

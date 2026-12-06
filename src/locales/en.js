@@ -60,7 +60,7 @@ export default {
 
   version: 'Version', aboutText: 'PassForge generates strong passwords and keeps them safe, only on your phone.',
   about1: 'Works without Internet, without an account', about2: 'AES-256 and RSA-2048 encryption', about3: 'Cryptographic random generation', about4: 'List protected by PIN, screenshots blocked',
-  privacy: 'Privacy', privacyText: 'PassForge does not collect, send or share any password or personal data. Everything stays encrypted on the device. The Internet connection is only used to show the ads of the free version (provided by Google AdMob, which never has access to your passwords).',
+  privacy: 'Privacy', privacyText: 'PassForge does not collect, send or share any password or personal data. Everything stays encrypted on the device. The Internet connection is used to show the ads of the free version (provided by Google AdMob, which never has access to your passwords) and to count app openings, uses and technical errors fully anonymously (numbers only, no identifier and no personal data).',
   ad: 'Ad', testBanner: 'Test ad banner', testInter: 'Test full-screen ad',
   mode_password: "Password",
   mode_passphrase: "Passphrase",

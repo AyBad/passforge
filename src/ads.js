@@ -1,3 +1,4 @@
+import { syphaxCount } from './syphax-stats.js';
 import { Capacitor } from '@capacitor/core';
 import { t } from './i18n.js';
 import { settings } from './store.js';
@@ -93,6 +94,7 @@ export async function afterSave() {
         if (!interReady) await prepareInterstitial();
         interReady = false;
         await admob.showInterstitial();
+        syphaxCount('ads');
         prepareInterstitial();
         return true;
       } catch (e) { interReady = false; }

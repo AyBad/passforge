@@ -60,7 +60,7 @@ export default {
 
   version: 'Versão', aboutText: 'O PassForge gera palavras-passe fortes e guarda-as em segurança, apenas no seu telemóvel.',
   about1: 'Funciona sem Internet e sem conta', about2: 'Cifra AES-256 e RSA-2048', about3: 'Geração aleatória criptográfica', about4: 'Lista protegida por PIN, capturas bloqueadas',
-  privacy: 'Privacidade', privacyText: 'O PassForge não recolhe, envia nem partilha palavras-passe ou dados pessoais. Tudo fica cifrado no dispositivo. A ligação à Internet serve apenas para mostrar os anúncios da versão gratuita (do Google AdMob, que nunca tem acesso às suas palavras-passe).',
+  privacy: 'Privacidade', privacyText: 'O PassForge não recolhe, envia nem partilha palavras-passe ou dados pessoais. Tudo fica cifrado no dispositivo. A ligação à Internet serve para mostrar os anúncios da versão gratuita (do Google AdMob, que nunca tem acesso às suas palavras-passe) e para contar de forma totalmente anónima as aberturas, utilizações e erros técnicos da app (apenas números, sem identificador nem dados pessoais).',
   ad: 'Anúncio', testBanner: 'Banner publicitário de teste', testInter: 'Anúncio de teste em ecrã inteiro',
   mode_password: "Palavra-passe",
   mode_passphrase: "Frase-passe",
