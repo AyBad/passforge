@@ -10,7 +10,7 @@ import * as billing from './billing.js';
 import { endSplash } from './splash.js';
 import { noteFirstUse, maybeAskReview, openStorePage } from './review.js';
 import { native, copy, saveFile, shareFile, pickFile, inExternal, bio } from './device.js';
-import { syphaxStart, syphaxCount } from './syphax-stats.js';   // compteurs anonymes + réglages à distance (console Thyna Apps)
+import { syphaxStart, syphaxCount } from './syphax-stats.js';   // compteurs anonymes + réglages à distance (console Thynext Apps)
 import { version } from '../package.json';
 
 const VERSION = __APP_VERSION__;
